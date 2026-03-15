@@ -1,0 +1,13 @@
+.dart_tool
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.iml
+.idea/
+.metadata
+test_app/build/
+test_app/.dart_tool/
+test_app/macos/Pods/
+test_app/macos/Flutter/ephemeral/
